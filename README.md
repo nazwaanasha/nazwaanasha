@@ -6,16 +6,16 @@
 
 ---
 
-Hi, I'm Nazwa Nashatasya, a final-year Computer Science student at Universitas Padjadjaran (GPA: 3.87/4.00)[cite: 1, 2]. I specialize in **Software & Backend Engineering**, **Frontend Development**, **Artificial Intelligence (Soft Computing & Computer Vision)**, and **Data Science & Analytics**[cite: 1, 2]. I enjoy building scalable applications, engineering AI-powered computer vision pipelines, designing interactive BI dashboards, and collaborating in fast-paced teams[cite: 1, 2].
+Hi, I'm Nazwa Nashatasya, a final-year Computer Science student at Universitas Padjadjaran (GPA: 3.87/4.00). I specialize in **Software & Backend Engineering**, **Frontend Development**, **Artificial Intelligence (Soft Computing & Computer Vision)**, and **Data Science & Analytics**. I enjoy building scalable applications, engineering AI-powered computer vision pipelines, designing interactive BI dashboards, and collaborating in fast-paced teams.
 
 ---
 
 ## 🌱 Currently
 
-I am focusing on full-stack web applications, neuro-fuzzy systems (ANFIS), computer vision pipelines, REST APIs, DevOps workflows, and data analytics[cite: 1, 2].  
+I am focusing on full-stack web applications, neuro-fuzzy systems (ANFIS), computer vision pipelines, REST APIs, DevOps workflows, and data analytics.  
 Some of my key projects across domains include:
 
-- 🌐 **Frontend Development**: Unit Layanan Terpadu (ULT) FMIPA Unpad, Paririmbon, Satu Data Unpad, NutriGrow, & Rupiah Pintar[cite: 1, 2].
+- 🌐 **Frontend Development**: Unit Layanan Terpadu (ULT) FMIPA Unpad, Paririmbon, Satu Data Unpad, NutriGrow, & Rupiah Pintar.
 - 💻 **Software & Backend Engineering**: IT Asset Inventory API (Node.js, Express, Docker, CI/CD).
 - 🤖 **Artificial Intelligence**: ANFIS Hybrid Facial Emotion & Stress Analyzer & VoiceBoost (Dysarthria Speech Classifier).
 - 📊 **Data Science & Decision Support**: Decision Support System (MCDM: SAW, WP, AHP, TOPSIS), Segmentasi Kesiapan Riset FMIPA Unpad (Clustering), & Olist E-Commerce Analytics Dashboard (Power BI).
@@ -28,11 +28,11 @@ Focusing on building responsive, performant, and interactive user interfaces wit
 
 - **Core Strengths:** Modern App Architecture (Next.js App Router), Interactive Visualizations, Rich Animation/Multimedia, Responsive UI/UX, Component Libraries.
 - **Featured Projects:**
-  - **Unit Layanan Terpadu (ULT) FMIPA Unpad:** Academic & public service portal built with Next.js 16, React 19, and Tailwind CSS v4[cite: 1, 2].
-  - **Paririmbon:** Semantic Knowledge Graph frontend using Next.js, SPARQL, and GSAP animations[cite: 1, 2].
-  - **Satu Data Unpad:** Institutional enterprise dashboard integrated with interactive Recharts visualizations[cite: 1, 2].
+  - **Unit Layanan Terpadu (ULT) FMIPA Unpad:** Academic & public service portal built with Next.js 16, React 19, and Tailwind CSS v4.
+  - **Paririmbon:** Semantic Knowledge Graph frontend using Next.js, SPARQL, and GSAP animations.
+  - **Satu Data Unpad:** Institutional enterprise dashboard integrated with interactive Recharts visualizations.
   - **Rupiah Pintar:** Interactive, gamified multimedia web app for elementary students built with React, TypeScript, and Motion.
-- **Frontend Tech Stack:** React 19, Next.js (v15/v16 App Router), TypeScript, JavaScript (ES6+), Vite, Tailwind CSS (v4), Motion, GSAP, Material UI, Radix UI, shadcn/ui, Recharts, HTML5/CSS3[cite: 1, 2].
+- **Frontend Tech Stack:** React 19, Next.js (v15/v16 App Router), TypeScript, JavaScript (ES6+), Vite, Tailwind CSS (v4), Motion, GSAP, Material UI, Radix UI, shadcn/ui, Recharts, HTML5/CSS3.
 
 ---
 
@@ -43,7 +43,7 @@ Focusing on building clean REST APIs, system architecture, unit testing, contain
 - **Core Strengths:** Modular Microservices, RESTful API Design, Automated Testing, Containerization, Continuous Integration/Continuous Deployment (CI/CD).
 - **Featured Projects:**
   - **IT Asset Inventory API:** RESTful API for Data Center hardware management featuring full CRUD, UUID generation, in-memory data structures, automated unit testing with Jest/Supertest, Dockerization, and GitHub Actions CI/CD workflows.
-- **Backend & DevOps Tech Stack:** Node.js, Express.js, Docker, Docker Compose, GitHub Actions (CI/CD), Jest, Supertest, REST APIs, Postman, PostgreSQL, MySQL, Supabase, Prisma ORM, T-SQL, C/C++, PHP (CodeIgniter)[cite: 1, 2].
+- **Backend & DevOps Tech Stack:** Node.js, Express.js, Docker, Docker Compose, GitHub Actions (CI/CD), Jest, Supertest, REST APIs, Postman, PostgreSQL, MySQL, Supabase, Prisma ORM, T-SQL, C/C++, PHP (CodeIgniter).
 
 ---
 
@@ -68,38 +68,38 @@ Focusing on Multi-Criteria Decision Making (MCDM), unsupervised machine learning
   - **Decision Support System (MCDM):** Dynamic Streamlit application implementing Simple Additive Weighting (**SAW**), Weighted Product (**WP**), Analytical Hierarchy Process (**AHP** with consistency index checking), and **TOPSIS** with matrix normalization and visual rankings.
   - **Segmentasi Kesiapan Riset FMIPA Unpad:** Interactive Data Mining app for student research readiness clustering using K-Means, DBSCAN, Divisive Hierarchical, PCA, and multi-metric evaluations.
   - **E-Commerce Olist Analytics Dashboard:** Business Intelligence report in Power BI with T-SQL ETL processes, Star Schema modeling, and 6-page multidimensional OLAP cubes (Slice, Dice, Drill-down).
-- **Data Competitions:** Finalist in GEMASTIK XVIII (Data Mining) & Semifinalist in DataVers ANAVA #20[cite: 1].
-- **Data Tech Stack:** Python (Pandas, NumPy, Scikit-learn), Microsoft Power BI, SQL Server (SSMS), Streamlit, T-SQL, PostgreSQL, SPARQL (Apache Jena Fuseki)[cite: 1, 2].
+- **Data Competitions:** Finalist in GEMASTIK XVIII (Data Mining) & Semifinalist in DataVers ANAVA #20.
+- **Data Tech Stack:** Python (Pandas, NumPy, Scikit-learn), Microsoft Power BI, SQL Server (SSMS), Streamlit, T-SQL, PostgreSQL, SPARQL (Apache Jena Fuseki).
 
 ---
 
 ## 🌟 Professional Experience
 
 ### 💡 Software Engineer Intern — ULT FMIPA Unpad *(May 2026 – Present)*
-- Developed 5 core user-facing pages (Authentication, Profile, Services, Information, Surveys)[cite: 1, 2].
-- Architected a high-availability tech stack using Next.js 16 App Router, Tailwind CSS 4, and Docker Compose[cite: 1, 2].
-- Handled UI design, frontend engineering, file uploads with FormData, and REST API integrations[cite: 1, 2].
+- Developed 5 core user-facing pages (Authentication, Profile, Services, Information, Surveys).
+- Architected a high-availability tech stack using Next.js 16 App Router, Tailwind CSS 4, and Docker Compose.
+- Handled UI design, frontend engineering, file uploads with FormData, and REST API integrations.
 
 ### 💻 Frontend Developer Intern — DPSI Unpad *(Feb 2026 – May 2026)*
-- Built critical data-driven pages for *Satu Data Unpad* (Dashboards, Categories, Groups, "Unpad dalam Angka")[cite: 1, 2].
-- Visualized institutional metrics and attendance data using Recharts and secure REST APIs[cite: 1, 2].
+- Built critical data-driven pages for *Satu Data Unpad* (Dashboards, Categories, Groups, "Unpad dalam Angka").
+- Visualized institutional metrics and attendance data using Recharts and secure REST APIs.
 
 ### 💻 Frontend Developer Intern — PT. Safeena Academy Potensi *(Nov 2025 – Jan 2026)*
-- Developed core web pages (Landing Page, Services, Contact) for `safeena-indonesia.com`[cite: 1, 2].
-- Built dynamic consultation flows integrated with WhatsApp and email CTA systems via Resend[cite: 1, 2].
-- Achieved 100% on-time delivery for weekly development milestones[cite: 1].
+- Developed core web pages (Landing Page, Services, Contact) for `safeena-indonesia.com`.
+- Built dynamic consultation flows integrated with WhatsApp and email CTA systems via Resend.
+- Achieved 100% on-time delivery for weekly development milestones.
 
 ### 🌐 Frontend Developer — TEDxPadjadjaran University 2025 *(Mar 2025 – Jul 2025)*
-- Built modular React components with Next.js App Router and Tailwind CSS[cite: 1, 2].
-- Contributed to a successful website launch resulting in 1,100+ unique visitors, 4,788 page views, and 200+ registrations within 20 days[cite: 1].
+- Built modular React components with Next.js App Router and Tailwind CSS.
+- Contributed to a successful website launch resulting in 1,100+ unique visitors, 4,788 page views, and 200+ registrations within 20 days.
 
 ---
 
 ## 🛠 Tools & Workflow
 
-Git • GitHub Actions • Docker • Docker Compose • OpenCV • TensorFlow / Keras • Jest • Supertest • Node.js • Express.js • Microsoft Power BI • SQL Server (SSMS) • Python • Streamlit • Playwright • Postman • VS Code • Figma • Trello • Notion • Agile/Scrum[cite: 1, 2]
+Git • GitHub Actions • Docker • Docker Compose • OpenCV • TensorFlow / Keras • Jest • Supertest • Node.js • Express.js • Microsoft Power BI • SQL Server (SSMS) • Python • Streamlit • Playwright • Postman • VS Code • Figma • Trello • Notion • Agile/Scrum
 
 ---
 
 Thanks for visiting my profile!  
-Feel free to explore my repositories or reach out via [LinkedIn](https://linkedin.com/in/nazwanashatasya)[cite: 1] or email at **nazwanasha27@gmail.com**[cite: 1, 2].
+Feel free to explore my repositories or reach out via [LinkedIn](https://linkedin.com/in/nazwanashatasya) or email at **nazwanasha27@gmail.com**.
